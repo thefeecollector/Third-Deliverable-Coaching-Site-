@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RECO Recovery Coaching | Contact</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+
+  <div class="container nav-container">
+    <div class="logo">RECO Recovery Coaching</div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+
+ <div class="hero hero-contact">
+    <p class="hero-name">Maximilian Bogin</p>
+    <div class="hero-text">
+      <h1>Contact RECO</h1>
+      <p>Confidential recovery coaching inquiries in Dallas, Texas.</p>
+      <a class="button" href="services.html">View Services</a>
+    </div>
+  </div>
+
+</header>
+
+<main class="container">
+
+  <section>
+    <h2>Contact Us</h2>
+
+    <p>
+      Use the form below and we’ll respond as soon as possible. If you need immediate help,
+      call 911 or go to the nearest emergency room.
+    </p>
+
+    <form action="#" method="post" class="reco-form">
+
+      <div class="form-group">
+        <label for="fullname"><strong>Full Name</strong></label>
+        <input type="text" id="fullname" name="fullname"
+               required minlength="2" maxlength="40"
+               placeholder="Enter your full name"
+               autocomplete="name">
+      </div>
+
+      <div class="form-group">
+        <label for="email"><strong>Email Address</strong></label>
+        <input type="email" id="email" name="email"
+               required
+               placeholder="you@example.com"
+               autocomplete="email">
+      </div>
+
+      <div class="form-group">
+        <label for="phone"><strong>Phone Number</strong></label>
+        <input type="tel" id="phone" name="phone"
+               required
+               placeholder="(123) 456-7890"
+               pattern="\(\d{3}\)\s\d{3}-\d{4}"
+               title="Please use this format: (123) 456-7890"
+               autocomplete="tel">
+      </div>
+
+      <div class="form-group">
+        <label for="contactdate"><strong>Preferred Contact Date</strong></label>
+        <input type="date" id="contactdate" name="contactdate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="inquiryFor"><strong>This Inquiry Is For</strong></label>
+        <select id="inquiryFor" name="inquiryFor" required>
+          <option value="">Select one</option>
+          <option value="self">Myself</option>
+          <option value="lovedone">A Loved One</option>
+          <option value="professional">Professional Referral</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <p><strong>Services of Interest</strong></p>
+
+        <label class="option" for="service-accountability">
+          <input type="checkbox" id="service-accountability" name="services" value="Accountability Monitoring">
+          Accountability Monitoring
+        </label>
+
+        <label class="option" for="service-coaching">
+          <input type="checkbox" id="service-coaching" name="services" value="Recovery Coaching">
+          Recovery Coaching
+        </label>
+
+        <label class="option" for="service-care">
+          <input type="checkbox" id="service-care" name="services" value="Care Coordination">
+          Care Coordination
+        </label>
+
+        <label class="option" for="service-detox">
+          <input type="checkbox" id="service-detox" name="services" value="At-Home Detox">
+          At-Home Detox
+        </label>
+      </div>
+
+      <div class="form-group">
+        <p><strong>Urgency</strong></p>
+
+        <label class="option" for="urgency-urgent">
+          <input type="radio" id="urgency-urgent" name="urgency" value="urgent" required>
+          Urgent (today)
+        </label>
+
+        <label class="option" for="urgency-soon">
+          <input type="radio" id="urgency-soon" name="urgency" value="soon">
+          Soon (next few days)
+        </label>
+
+        <label class="option" for="urgency-planning">
+          <input type="radio" id="urgency-planning" name="urgency" value="planning">
+          Planning ahead
+        </label>
+      </div>
+
+      <div class="form-group">
+        <label for="message"><strong>Message</strong></label>
+        <textarea id="message" name="message" rows="6"
+                  required minlength="10" maxlength="700"
+                  placeholder="Share any helpful details (10 to 700 characters)."></textarea>
+
+        <p class="form-note">
+          Note: Submitting this form does not create a client relationship and is not emergency care.
+        </p>
+      </div>
+
+      <div class="form-buttons">
+        <input type="submit" value="Submit" class="button">
+        <input type="reset" value="Clear" class="button button-secondary">
+      </div>
+
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <p>© 2026 RECO Recovery Coaching | Dallas, Texas</p>
+  </div>
+</footer>
+
+</body>
+</html>
